@@ -23,19 +23,8 @@
     "tailwindcss": "^4.1.0",
     "typescript": "^5.7.2",
     "vite": "^6.0.5"
-  }
-}
-{
-  "name": "your-project-name",
-  "version": "1.0.0",
-  "scripts": {
-    "build": "vite build"
-  },
-  "dependencies": {
-    "esbuild": "^0.25.12",
-    "vite": "..."
   },
   "allowScripts": {
-    "esbuild": true
+    "esbuild@0.25.12": true
   }
 }
